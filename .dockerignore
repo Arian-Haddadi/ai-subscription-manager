@@ -1,0 +1,10 @@
+**
+!src/
+!src/*.php
+!public/
+!public/*.php
+!public/*.css
+!bin/
+!bin/*.php
+!tests/
+!tests/*.php

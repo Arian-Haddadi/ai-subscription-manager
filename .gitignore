@@ -1,0 +1,14 @@
+/var/
+/.env*
+*.sqlite*
+*.db
+*.csv
+*.xlsx
+*.log
+*.pem
+*.key
+/graphify-out/
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
